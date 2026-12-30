@@ -2,6 +2,24 @@
 
 Changelog of rimfrost-regel-bekraftabeslut-bff.
 
+## 0.1.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([e21d7](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/e21d762eb674882) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.framework.bff:rimfrost-framework-bff to v0.0.5 ([565f2](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/565f2ffe8ff8e2b) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([c47ec](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/c47ec9c64194b13) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([0b310](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/0b3101fae88f9cc) renovate[bot])  
+- update node.js to v24.23.0 ([df699](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/df69987530d18c9) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([824a1](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/824a117a74d614b) renovate[bot])  
+## rimfrost-1_3 (2026-11-23)
+
 ## 0.0.5 (2026-11-23)
 
 ### Bug Fixes
