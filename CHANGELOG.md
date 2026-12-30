@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-bekraftabeslut-bff.
 
+## 0.1.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-bff to 0.1.0 ([e7d37](https://github.com/Forsakringskassan/rimfrost-regel-bekraftabeslut-bff/commit/e7d372b8e7900d0) Ulf Slunga)  
+
 ## 0.1.0 (2026-12-29)
 
 ### Features
